@@ -1,0 +1,19 @@
+body{
+    table, th, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+            text-align: center;
+            padding: 6px;
+        }
+
+           th {
+            background-color:darkolivegreen; 
+            color: white; 
+            padding: 8px;
+           }
+           
+           table{
+            margin:30px auto;
+           }
+
+}
